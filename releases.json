@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T11:48:11Z",
+  "generated": "2026-11-29T11:58:08Z",
   "roc": {
     "nightly": "nightly-2026-11-13-03dce41"
   },
@@ -67,93 +67,98 @@
       "variant": null,
       "releases": [
         {
+          "tag": "0.9.0-rc1",
+          "url": "https://github.com/lukewilliamboswell/roc-star/releases/download/0.9.0-rc1/47WEERg4Tv2vSQ2YZhenqkxy2TEE38sJpfUkX1UgsRR8.tar.zst",
+          "published": "2026-11-29T08:39:10Z"
+        },
+        {
           "tag": "0.8.0",
-          "url": "https://github.com/lukewilliamboswell/roc-fuzz/releases/download/0.8.0/BUNcJDHxCd7xLVSe3WBioyXqR6tm1MqXwzwGgtnmqK43.tar.zst",
+          "url": "https://github.com/lukewilliamboswell/roc-star/releases/download/0.8.0/BUNcJDHxCd7xLVSe3WBioyXqR6tm1MqXwzwGgtnmqK43.tar.zst",
           "published": "2026-11-24T10:28:39Z"
         },
         {
           "tag": "0.7.0",
-          "url": "https://github.com/lukewilliamboswell/roc-fuzz/releases/download/0.7.0/HBigHQhVZWEF2EkLxpYK35u8P6UNsAmPYxpNFTxXK1Br.tar.zst",
+          "url": "https://github.com/lukewilliamboswell/roc-star/releases/download/0.7.0/HBigHQhVZWEF2EkLxpYK35u8P6UNsAmPYxpNFTxXK1Br.tar.zst",
           "published": "2026-11-18T22:34:59Z"
         },
         {
           "tag": "0.7.0-rc1",
-          "url": "https://github.com/lukewilliamboswell/roc-fuzz/releases/download/0.7.0-rc1/HBigHQhVZWEF2EkLxpYK35u8P6UNsAmPYxpNFTxXK1Br.tar.zst",
+          "url": "https://github.com/lukewilliamboswell/roc-star/releases/download/0.7.0-rc1/HBigHQhVZWEF2EkLxpYK35u8P6UNsAmPYxpNFTxXK1Br.tar.zst",
           "published": "2026-11-18T02:28:57Z"
         },
         {
           "tag": "0.6.2",
-          "url": "https://github.com/lukewilliamboswell/roc-fuzz/releases/download/0.6.2/3kyiehxxzwAsjM23uCQGJ3Hx7dAAdzSGtK3k9Jq7Egtu.tar.zst",
+          "url": "https://github.com/lukewilliamboswell/roc-star/releases/download/0.6.2/3kyiehxxzwAsjM23uCQGJ3Hx7dAAdzSGtK3k9Jq7Egtu.tar.zst",
           "published": "2026-11-13T22:39:14Z"
         },
         {
           "tag": "0.6.1",
-          "url": "https://github.com/lukewilliamboswell/roc-fuzz/releases/download/0.6.1/GDoZFRDnzMRiVk9nE8wdWn52btGsM1GhcY9VDKqy9f1Y.tar.zst",
+          "url": "https://github.com/lukewilliamboswell/roc-star/releases/download/0.6.1/GDoZFRDnzMRiVk9nE8wdWn52btGsM1GhcY9VDKqy9f1Y.tar.zst",
           "published": "2026-11-12T04:17:14Z"
         },
         {
           "tag": "0.6.0",
-          "url": "https://github.com/lukewilliamboswell/roc-fuzz/releases/download/0.6.0/6uc3YKGydgEnS2nrCimSYWDNfT6drYcgU52VAwqrb6DS.tar.zst",
+          "url": "https://github.com/lukewilliamboswell/roc-star/releases/download/0.6.0/6uc3YKGydgEnS2nrCimSYWDNfT6drYcgU52VAwqrb6DS.tar.zst",
           "published": "2026-11-10T23:28:25Z"
         },
         {
           "tag": "0.5.0",
-          "url": "https://github.com/lukewilliamboswell/roc-fuzz/releases/download/0.5.0/9WT86CuwM7ZJBSs8iTd1jLyrUFTTiGp5hcJE63TwswGE.tar.zst",
+          "url": "https://github.com/lukewilliamboswell/roc-star/releases/download/0.5.0/9WT86CuwM7ZJBSs8iTd1jLyrUFTTiGp5hcJE63TwswGE.tar.zst",
           "published": "2026-10-28T06:10:46Z"
         },
         {
           "tag": "0.4.5",
-          "url": "https://github.com/lukewilliamboswell/roc-fuzz/releases/download/0.4.5/D4YgxZeGd6MqK1wA17xERBocQHnVff3c8UNmDcvGeF7J.tar.zst",
+          "url": "https://github.com/lukewilliamboswell/roc-star/releases/download/0.4.5/D4YgxZeGd6MqK1wA17xERBocQHnVff3c8UNmDcvGeF7J.tar.zst",
           "published": "2026-10-28T00:59:13Z"
         },
         {
           "tag": "0.4.4",
-          "url": "https://github.com/lukewilliamboswell/roc-fuzz/releases/download/0.4.4/D4YgxZeGd6MqK1wA17xERBocQHnVff3c8UNmDcvGeF7J.tar.zst",
+          "url": "https://github.com/lukewilliamboswell/roc-star/releases/download/0.4.4/D4YgxZeGd6MqK1wA17xERBocQHnVff3c8UNmDcvGeF7J.tar.zst",
           "published": "2026-10-24T10:36:48Z"
         },
         {
           "tag": "0.4.3",
-          "url": "https://github.com/lukewilliamboswell/roc-fuzz/releases/download/0.4.3/41NK5FShyGC9Z8HNpUdUeXMWwLmLNfFxsfmLvdPL4Fxb.tar.zst",
+          "url": "https://github.com/lukewilliamboswell/roc-star/releases/download/0.4.3/41NK5FShyGC9Z8HNpUdUeXMWwLmLNfFxsfmLvdPL4Fxb.tar.zst",
           "published": "2026-10-05T07:49:16Z"
         },
         {
           "tag": "0.4.2",
-          "url": "https://github.com/lukewilliamboswell/roc-fuzz/releases/download/0.4.2/9weENCAXVZV14WFpwHqP3rpn46EDJWQQknSLpa1Hg5nL.tar.zst",
+          "url": "https://github.com/lukewilliamboswell/roc-star/releases/download/0.4.2/9weENCAXVZV14WFpwHqP3rpn46EDJWQQknSLpa1Hg5nL.tar.zst",
           "published": "2026-09-30T08:09:42Z"
         },
         {
           "tag": "0.4.1",
-          "url": "https://github.com/lukewilliamboswell/roc-fuzz/releases/download/0.4.1/FfSwkD2HdA63fcar5Z4EQpTBSGy4LcvEGenqzgiy9Mix.tar.zst",
+          "url": "https://github.com/lukewilliamboswell/roc-star/releases/download/0.4.1/FfSwkD2HdA63fcar5Z4EQpTBSGy4LcvEGenqzgiy9Mix.tar.zst",
           "published": "2026-09-27T22:05:07Z"
         },
         {
           "tag": "0.4.0",
-          "url": "https://github.com/lukewilliamboswell/roc-fuzz/releases/download/0.4.0/48CzVvKajknVyVZnV8zCAk9cYuv7v1q9tJHSgwqfGorC.tar.zst",
+          "url": "https://github.com/lukewilliamboswell/roc-star/releases/download/0.4.0/48CzVvKajknVyVZnV8zCAk9cYuv7v1q9tJHSgwqfGorC.tar.zst",
           "published": "2026-09-27T21:42:45Z"
         },
         {
           "tag": "0.4.0-rc1",
-          "url": "https://github.com/lukewilliamboswell/roc-fuzz/releases/download/0.4.0-rc1/9k2cfuAWoBfcRBRiVbriXFf1dHktoRBbieifYN7NmTHc.tar.zst",
+          "url": "https://github.com/lukewilliamboswell/roc-star/releases/download/0.4.0-rc1/9k2cfuAWoBfcRBRiVbriXFf1dHktoRBbieifYN7NmTHc.tar.zst",
           "published": "2026-09-08T08:17:04Z"
         },
         {
           "tag": "0.3.0",
-          "url": "https://github.com/lukewilliamboswell/roc-fuzz/releases/download/0.3.0/FTcKnkDxL1ZXfKsxeLmNKZ6XKnuKDd47Gv79ThxLYSfw.tar.zst",
+          "url": "https://github.com/lukewilliamboswell/roc-star/releases/download/0.3.0/FTcKnkDxL1ZXfKsxeLmNKZ6XKnuKDd47Gv79ThxLYSfw.tar.zst",
           "published": "2026-08-25T03:59:20Z"
         },
         {
           "tag": "0.2.1",
-          "url": "https://github.com/lukewilliamboswell/roc-fuzz/releases/download/0.2.1/9Qpttb6LTgcMaVsSBLsnaiS2mDUrf6Bxa6dX9Rqwviz4.tar.zst",
+          "url": "https://github.com/lukewilliamboswell/roc-star/releases/download/0.2.1/9Qpttb6LTgcMaVsSBLsnaiS2mDUrf6Bxa6dX9Rqwviz4.tar.zst",
           "published": "2026-08-10T01:38:07Z"
         },
         {
           "tag": "0.2.0",
-          "url": "https://github.com/lukewilliamboswell/roc-fuzz/releases/download/0.2.0/9xpnP9ZqhuLk2D2LcYCFbqdkN3cpaKhERdoesPPrfKyM.tar.zst",
+          "url": "https://github.com/lukewilliamboswell/roc-star/releases/download/0.2.0/9xpnP9ZqhuLk2D2LcYCFbqdkN3cpaKhERdoesPPrfKyM.tar.zst",
           "published": "2026-08-09T00:55:58Z"
         },
         {
           "tag": "0.1.0",
-          "url": "https://github.com/lukewilliamboswell/roc-fuzz/releases/download/0.1.0/5q6rwz3sTb1ftaFPS6E57yBjKNf2dwSxgrDVpw5XJ531.tar.zst",
+          "url": "https://github.com/lukewilliamboswell/roc-star/releases/download/0.1.0/5q6rwz3sTb1ftaFPS6E57yBjKNf2dwSxgrDVpw5XJ531.tar.zst",
           "published": "2026-08-08T00:57:33Z"
         }
       ]
@@ -881,6 +886,16 @@
       "variant": null,
       "releases": [
         {
+          "tag": "0.2.2",
+          "url": "https://github.com/lukewilliamboswell/roc-font/releases/download/0.2.2/ANMZU7M32nj7s2pKZnbjHpzsJjJSMFNoYMdEFa6KYo8Z.tar.zst",
+          "published": "2026-11-29T10:41:33Z"
+        },
+        {
+          "tag": "0.2.1",
+          "url": "https://github.com/lukewilliamboswell/roc-font/releases/download/0.2.1/FQLdPYwz6xJD3n7Bg3Y8ACd3Aym4aYvBGybd9Z3tAnjN.tar.zst",
+          "published": "2026-11-29T10:17:17Z"
+        },
+        {
           "tag": "0.2.0",
           "url": "https://github.com/lukewilliamboswell/roc-font/releases/download/0.2.0/FQLdPYwz6xJD3n7Bg3Y8ACd3Aym4aYvBGybd9Z3tAnjN.tar.zst",
           "published": "2026-11-26T03:21:17Z"
@@ -1028,6 +1043,16 @@
       "alias": "parser",
       "variant": null,
       "releases": [
+        {
+          "tag": "8.0.0-rc.1",
+          "url": "https://github.com/lukewilliamboswell/roc-parser/releases/download/8.0.0-rc.1/43M3rLZzsD8BhQtPdpupYkyu7HomLBz4Y7DcxVwTKPA8.tar.zst",
+          "published": "2026-11-29T01:18:15Z"
+        },
+        {
+          "tag": "7.0.0",
+          "url": "https://github.com/lukewilliamboswell/roc-parser/releases/download/7.0.0/AQYo9jyEyvvZDqbburZzjF2v1H2Ei1PSsipXYeQypWyh.tar.zst",
+          "published": "2026-11-28T11:53:30Z"
+        },
         {
           "tag": "6.0.0",
           "url": "https://github.com/lukewilliamboswell/roc-parser/releases/download/6.0.0/7j67bdgEMRsua6VnhcYASXRymN5pYgUC9qV4bHFupbf9.tar.zst",
