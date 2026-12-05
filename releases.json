@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T21:08:11Z",
+  "generated": "2026-12-05T11:59:03Z",
   "roc": {
     "nightly": "nightly-2026-11-13-03dce41"
   },
@@ -312,6 +312,11 @@
       "variant": "default",
       "releases": [
         {
+          "tag": "0.14.0",
+          "url": "https://github.com/lukewilliamboswell/roc-ray/releases/download/0.14.0/default-FVprsBFbDLgQMWXEvpcuwJTuakRAeq1dV6jcfG71n8B8.tar.zst",
+          "published": "2026-12-04T09:20:32Z"
+        },
+        {
           "tag": "0.13.1",
           "url": "https://github.com/lukewilliamboswell/roc-ray/releases/download/0.13.1/default-8QntQnkNftNUXPXxWjhxrzjqcvZ22MeLRbjFbDSfQzqT.tar.zst",
           "published": "2026-11-26T00:40:03Z"
@@ -343,6 +348,11 @@
       "alias": "pf",
       "variant": "wayland",
       "releases": [
+        {
+          "tag": "0.14.0",
+          "url": "https://github.com/lukewilliamboswell/roc-ray/releases/download/0.14.0/wayland-6oJsQPn5J1xLzzbuwVN537jjAnT6QNcp7RgzHaY6wD4m.tar.zst",
+          "published": "2026-12-04T09:20:32Z"
+        },
         {
           "tag": "0.13.1",
           "url": "https://github.com/lukewilliamboswell/roc-ray/releases/download/0.13.1/wayland-2KAsaT1MLyWnGGfmH7EdSoWuFsL5oUD6zbrB4ZJcKLon.tar.zst",
