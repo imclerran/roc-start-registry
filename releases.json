@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T18:16:34Z",
+  "generated": "2026-12-13T17:46:23Z",
   "roc": {
     "nightly": "nightly-2026-11-13-03dce41"
   },
@@ -906,6 +906,11 @@
       "variant": null,
       "releases": [
         {
+          "tag": "0.3.0",
+          "url": "https://github.com/lukewilliamboswell/roc-font/releases/download/0.3.0/2ofTgesjS6payq9QQBJF3azSxoDW4EEjmvLVYDC8xJN8.tar.zst",
+          "published": "2026-12-13T00:21:20Z"
+        },
+        {
           "tag": "0.2.2",
           "url": "https://github.com/lukewilliamboswell/roc-font/releases/download/0.2.2/ANMZU7M32nj7s2pKZnbjHpzsJjJSMFNoYMdEFa6KYo8Z.tar.zst",
           "published": "2026-11-29T10:41:33Z"
@@ -1064,6 +1069,11 @@
       "variant": null,
       "releases": [
         {
+          "tag": "8.0.0",
+          "url": "https://github.com/lukewilliamboswell/roc-parser/releases/download/8.0.0/QPjv6NUUjYwRwr35Xfj1pjfTLRMre7ZnWq2zyQpxs7M.tar.zst",
+          "published": "2026-12-12T22:03:07Z"
+        },
+        {
           "tag": "8.0.0-rc.1",
           "url": "https://github.com/lukewilliamboswell/roc-parser/releases/download/8.0.0-rc.1/43M3rLZzsD8BhQtPdpupYkyu7HomLBz4Y7DcxVwTKPA8.tar.zst",
           "published": "2026-11-29T01:18:15Z"
@@ -1180,6 +1190,11 @@
       "alias": "pdf",
       "variant": null,
       "releases": [
+        {
+          "tag": "0.8.0",
+          "url": "https://github.com/lukewilliamboswell/roc-pdf/releases/download/0.8.0/CSkLRQkna6AZisc4MVvjLdJkPvcGyqjNqrDfrhLZHVTi.tar.zst",
+          "published": "2026-12-13T05:45:54Z"
+        },
         {
           "tag": "0.7.0",
           "url": "https://github.com/lukewilliamboswell/roc-pdf/releases/download/0.7.0/92FuzV6jfMirJt255b2HbswRf1xgAX7XFQQ6DdYosc5J.tar.zst",
