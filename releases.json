@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T17:46:23Z",
+  "generated": "2026-12-14T19:19:32Z",
   "roc": {
     "nightly": "nightly-2026-11-13-03dce41"
   },
@@ -506,6 +506,11 @@
       "alias": "pf",
       "variant": null,
       "releases": [
+        {
+          "tag": "0.29.0",
+          "url": "https://github.com/roc-lang/basic-cli/releases/download/0.29.0/9WyaGWRAjfxQYBS6Q1BkXR3F1mauDvLUzQDaQmLVAWWC.tar.zst",
+          "published": "2026-12-14T02:16:05Z"
+        },
         {
           "tag": "0.28.1",
           "url": "https://github.com/roc-lang/basic-cli/releases/download/0.28.1/7brgwR8YUqfeGrkdfF1V4GPPN7DnP7ftqub9KcrTEZtr.tar.zst",
