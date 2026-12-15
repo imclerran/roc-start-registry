@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T19:19:32Z",
+  "generated": "2026-12-15T23:09:26Z",
   "roc": {
     "nightly": "nightly-2026-11-13-03dce41"
   },
@@ -801,6 +801,11 @@
       "alias": "random",
       "variant": null,
       "releases": [
+        {
+          "tag": "0.10.0",
+          "url": "https://github.com/kili-ilo/roc-random/releases/download/0.10.0/DEXPx4NGqzcbSio29GeFZBtCQkNJzQDRxwafsB8k8H2C.tar.zst",
+          "published": "2026-12-14T22:05:28Z"
+        },
         {
           "tag": "0.9.3",
           "url": "https://github.com/kili-ilo/roc-random/releases/download/0.9.3/HoULZB8QzktiNPYSe9myzy9JQzm1nMbjDPVWoA63QpVf.tar.zst",
