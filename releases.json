@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T23:09:26Z",
+  "generated": "2026-12-17T09:53:05Z",
   "roc": {
     "nightly": "nightly-2026-11-13-03dce41"
   },
@@ -317,6 +317,11 @@
       "variant": "default",
       "releases": [
         {
+          "tag": "0.15.0-rc.1",
+          "url": "https://github.com/lukewilliamboswell/roc-ray/releases/download/0.15.0-rc.1/default-57XMBNWkMbrJugagk7AmwncFSxomvjf2SpJX8uhtQkym.tar.zst",
+          "published": "2026-12-17T07:05:24Z"
+        },
+        {
           "tag": "0.14.0",
           "url": "https://github.com/lukewilliamboswell/roc-ray/releases/download/0.14.0/default-FVprsBFbDLgQMWXEvpcuwJTuakRAeq1dV6jcfG71n8B8.tar.zst",
           "published": "2026-12-04T09:20:32Z"
@@ -353,6 +358,11 @@
       "alias": "pf",
       "variant": "wayland",
       "releases": [
+        {
+          "tag": "0.15.0-rc.1",
+          "url": "https://github.com/lukewilliamboswell/roc-ray/releases/download/0.15.0-rc.1/wayland-34s6H2TzRtYQHuhxtH5rJGgf37Nb7eawdbS5RyqmBEYs.tar.zst",
+          "published": "2026-12-17T07:05:24Z"
+        },
         {
           "tag": "0.14.0",
           "url": "https://github.com/lukewilliamboswell/roc-ray/releases/download/0.14.0/wayland-6oJsQPn5J1xLzzbuwVN537jjAnT6QNcp7RgzHaY6wD4m.tar.zst",
@@ -853,6 +863,11 @@
       "alias": "ansi",
       "variant": null,
       "releases": [
+        {
+          "tag": "0.14.1",
+          "url": "https://github.com/lukewilliamboswell/roc-ansi/releases/download/0.14.1/2aWww1JQLjrJdf18oHrZsxsRS9xkDU8RPsNAWwXHdxDc.tar.zst",
+          "published": "2026-12-17T05:48:27Z"
+        },
         {
           "tag": "0.14.0",
           "url": "https://github.com/lukewilliamboswell/roc-ansi/releases/download/0.14.0/2aWww1JQLjrJdf18oHrZsxsRS9xkDU8RPsNAWwXHdxDc.tar.zst",
@@ -1735,6 +1750,11 @@
       "alias": "playwright",
       "variant": null,
       "releases": [
+        {
+          "tag": "0.16.0",
+          "url": "https://github.com/niclas-ahden/roc-playwright/releases/download/0.16.0/2RWXwMiEEyM6eZVVmHEcS5Kwe5mS9axnHzbcG9m3TPky.tar.zst",
+          "published": "2026-12-16T23:20:22Z"
+        },
         {
           "tag": "0.15.2",
           "url": "https://github.com/niclas-ahden/roc-playwright/releases/download/0.15.2/BFCzMMp3DePaKT1sLy1m38p7qS5QB3okSVoFy6A1Y3Jf.tar.zst",
