@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T09:53:05Z",
+  "generated": "2026-12-19T09:15:00Z",
   "roc": {
     "nightly": "nightly-2026-11-13-03dce41"
   },
@@ -259,6 +259,11 @@
       "alias": "pf",
       "variant": null,
       "releases": [
+        {
+          "tag": "1.2.0",
+          "url": "https://github.com/lukewilliamboswell/roc-platform-template-zig/releases/download/1.2.0/4TBg4QevEDehH29pkJ1ajYPUjJpwHifCkAXkqAdJ2SXL.tar.zst",
+          "published": "2026-12-19T04:53:34Z"
+        },
         {
           "tag": "1.1.3",
           "url": "https://github.com/lukewilliamboswell/roc-platform-template-zig/releases/download/1.1.3/EwQLrgYps1wxC6mgg6mqoRUEEyWFdLNqHyVMqSsojzh.tar.zst",
