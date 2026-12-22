@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T10:38:04Z",
+  "generated": "2026-12-22T10:16:23Z",
   "roc": {
     "nightly": "nightly-2026-11-13-03dce41"
   },
@@ -804,6 +804,11 @@
       "alias": "toml",
       "variant": null,
       "releases": [
+        {
+          "tag": "0.2.1",
+          "url": "https://github.com/Karakatiza666/roc-toml/releases/download/0.2.1/Gw3Z665NfjzPr7LqCYiwyTmaLLEJu9K9m7W39ZYNQyKw.tar.zst",
+          "published": "2026-12-21T13:14:15Z"
+        },
         {
           "tag": "0.2.0",
           "url": "https://github.com/Karakatiza666/roc-toml/releases/download/0.2.0/2jDX3pSSC7cpPb3iuoemnX1BkYJfsxQTHB2p2vBsUzz7.tar.zst",
