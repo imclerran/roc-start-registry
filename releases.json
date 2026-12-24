@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T10:16:23Z",
+  "generated": "2026-12-24T10:25:35Z",
   "roc": {
     "nightly": "nightly-2026-11-13-03dce41"
   },
@@ -2216,6 +2216,11 @@
       "alias": "unicode",
       "variant": null,
       "releases": [
+        {
+          "tag": "4.4.1",
+          "url": "https://github.com/roc-lang/unicode/releases/download/4.4.1/7aDTnWAtMcnE4fwtFAbRDehuW4NTSBXZmQD73WdEMG4C.tar.zst",
+          "published": "2026-12-23T18:29:55Z"
+        },
         {
           "tag": "4.4.0",
           "url": "https://github.com/roc-lang/unicode/releases/download/4.4.0/9qGDBYdjWTJFMhauxdUMpWHDQuzRd4E4E2dtBDHNffnS.tar.zst",
