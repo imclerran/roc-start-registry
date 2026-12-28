@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T10:19:07Z",
+  "generated": "2026-12-28T11:33:25Z",
   "roc": {
     "nightly": "nightly-2026-11-13-03dce41"
   },
@@ -66,6 +66,11 @@
       "alias": "pf",
       "variant": null,
       "releases": [
+        {
+          "tag": "0.12.0",
+          "url": "https://github.com/lukewilliamboswell/roc-star/releases/download/0.12.0/7EmMX5DqWBktmkDiNwF9BQquac3AjPPZ66uM6nNNv1v9.tar.zst",
+          "published": "2026-12-27T11:10:15Z"
+        },
         {
           "tag": "0.11.0",
           "url": "https://github.com/lukewilliamboswell/roc-star/releases/download/0.11.0/CYVGuRE8tBu5sCEK7mb8oXMksFtoehJiGtaqVx4FagCc.tar.zst",
