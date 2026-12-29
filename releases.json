@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T11:33:25Z",
+  "generated": "2026-12-29T10:59:53Z",
   "roc": {
     "nightly": "nightly-2026-11-13-03dce41"
   },
@@ -66,6 +66,11 @@
       "alias": "pf",
       "variant": null,
       "releases": [
+        {
+          "tag": "0.12.1",
+          "url": "https://github.com/lukewilliamboswell/roc-star/releases/download/0.12.1/CjMze4KByNnYZDSbv1N3NyGWAbbuMA4mJExQ7mLUuLQ9.tar.zst",
+          "published": "2026-12-29T09:36:56Z"
+        },
         {
           "tag": "0.12.0",
           "url": "https://github.com/lukewilliamboswell/roc-star/releases/download/0.12.0/7EmMX5DqWBktmkDiNwF9BQquac3AjPPZ66uM6nNNv1v9.tar.zst",
@@ -951,6 +956,11 @@
       "variant": null,
       "releases": [
         {
+          "tag": "0.3.2",
+          "url": "https://github.com/lukewilliamboswell/roc-font/releases/download/0.3.2/AGkpnwasDhWwweWoXdpB5VJqAwx83Gho4VsfW6Mv52RM.tar.zst",
+          "published": "2026-12-29T05:30:39Z"
+        },
+        {
           "tag": "0.3.1",
           "url": "https://github.com/lukewilliamboswell/roc-font/releases/download/0.3.1/2ofTgesjS6payq9QQBJF3azSxoDW4EEjmvLVYDC8xJN8.tar.zst",
           "published": "2026-12-27T03:09:24Z"
@@ -1018,6 +1028,11 @@
       "variant": "layout",
       "releases": [
         {
+          "tag": "0.6.0",
+          "url": "https://github.com/lukewilliamboswell/roc-graph-layout/releases/download/0.6.0/layout-6aztpc7KnHNPB1yFqdkAhGXEwA1VWJq8um3z55atSiYR.tar.zst",
+          "published": "2026-12-29T07:26:50Z"
+        },
+        {
           "tag": "0.5.0",
           "url": "https://github.com/lukewilliamboswell/roc-graph-layout/releases/download/0.5.0/layout-GYNv1c9YMtJtqRVUBmERrZYvpVWWdydRWc3yjamdtW64.tar.zst",
           "published": "2026-12-21T06:32:31Z"
@@ -1059,6 +1074,11 @@
       "alias": "mermaid",
       "variant": "mermaid",
       "releases": [
+        {
+          "tag": "0.6.0",
+          "url": "https://github.com/lukewilliamboswell/roc-graph-layout/releases/download/0.6.0/mermaid-4JGQfuE6wi4GuLkPJZvVuY7iWS43PL6QWeLqGrGJToMR.tar.zst",
+          "published": "2026-12-29T07:26:50Z"
+        },
         {
           "tag": "0.5.0",
           "url": "https://github.com/lukewilliamboswell/roc-graph-layout/releases/download/0.5.0/mermaid-GCxHhEut1ZPWqxyJxjGrfovmDUzMZ9sRdmpVETqFAaoL.tar.zst",
@@ -1128,6 +1148,11 @@
       "alias": "parser",
       "variant": null,
       "releases": [
+        {
+          "tag": "10.0.0",
+          "url": "https://github.com/lukewilliamboswell/roc-parser/releases/download/10.0.0/9aBn5scsUBbtojAT2c8n6wmHDuJCBMscWSL1JnbKfy4P.tar.zst",
+          "published": "2026-12-29T04:33:14Z"
+        },
         {
           "tag": "9.0.0",
           "url": "https://github.com/lukewilliamboswell/roc-parser/releases/download/9.0.0/2Aqpvt8yMwQ72E7sAXSABg7CyEgBEVXvBR89tyKbcQ46.tar.zst",
@@ -1550,6 +1575,11 @@
       "variant": null,
       "releases": [
         {
+          "tag": "0.5.2",
+          "url": "https://github.com/niclas-ahden/roc-deflate/releases/download/0.5.2/5Nwtp9pXWzE4NfGX9r999YtMKr9EaZvmveMZT7MwbUoQ.tar.zst",
+          "published": "2026-12-28T18:23:24Z"
+        },
+        {
           "tag": "0.5.1",
           "url": "https://github.com/niclas-ahden/roc-deflate/releases/download/0.5.1/Cw6pRiwXiLWXafQSc7asFE4wVWQjmaEwXSQW9UAaybpn.tar.zst",
           "published": "2026-10-25T10:52:18Z"
@@ -1738,6 +1768,11 @@
       "alias": "pg",
       "variant": null,
       "releases": [
+        {
+          "tag": "0.5.5",
+          "url": "https://github.com/niclas-ahden/roc-pg/releases/download/0.5.5/7KYcTm8vD1DGuyHvKYDA26E5Sj7rnY8gopdtvgqVW8pN.tar.zst",
+          "published": "2026-12-28T18:22:25Z"
+        },
         {
           "tag": "0.5.4",
           "url": "https://github.com/niclas-ahden/roc-pg/releases/download/0.5.4/Gf5P1QxtUx2T4sW4yCsCNNV8hok8MGSsjEnvALAVJ3Yk.tar.zst",
@@ -1939,6 +1974,11 @@
       "variant": null,
       "releases": [
         {
+          "tag": "0.7.2",
+          "url": "https://github.com/niclas-ahden/roc-spec/releases/download/0.7.2/232wxwwGKs7acLevHX4N1WSz3j18wUnYC2VL5PSJNi6A.tar.zst",
+          "published": "2026-12-28T18:28:59Z"
+        },
+        {
           "tag": "0.7.1",
           "url": "https://github.com/niclas-ahden/roc-spec/releases/download/0.7.1/GXr8UJ7VDaJ8HYykmVYtTjLs7X4bZeE9YDTzAHoVXFJ9.tar.zst",
           "published": "2026-11-17T23:59:51Z"
@@ -2035,6 +2075,11 @@
       "variant": null,
       "releases": [
         {
+          "tag": "0.2.8",
+          "url": "https://github.com/niclas-ahden/roc-xlsx/releases/download/0.2.8/2MZExCXU8R1yxW8WyojW7MgFdbxa4r825yiG4bBnkFGV.tar.zst",
+          "published": "2026-12-28T18:45:49Z"
+        },
+        {
           "tag": "0.2.7",
           "url": "https://github.com/niclas-ahden/roc-xlsx/releases/download/0.2.7/6bfy4TGX79eZ8V2hJww22mJJqkBGu2jtf1hMiF8TXPMw.tar.zst",
           "published": "2026-11-17T20:46:21Z"
@@ -2128,6 +2173,11 @@
       "alias": "zip",
       "variant": null,
       "releases": [
+        {
+          "tag": "0.2.4",
+          "url": "https://github.com/niclas-ahden/roc-zip/releases/download/0.2.4/9qRYpvV8MLiHYnihQ5N2qDf8pTjdQ1GFEPDNSYbg17Y9.tar.zst",
+          "published": "2026-12-28T18:27:42Z"
+        },
         {
           "tag": "0.2.3",
           "url": "https://github.com/niclas-ahden/roc-zip/releases/download/0.2.3/H15dKDAKrMTpgSnC4eQUVqaSUeYW4Lw97hcNUvXBdnb1.tar.zst",
